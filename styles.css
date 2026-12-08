@@ -881,6 +881,7 @@ h3 {
   margin: 50px 0 14px;
   padding-top: 18px;
   border-top: 1px solid #edf0ec;
+  scroll-margin-top: 100px;
 }
 
 .private-project-heading > span {
