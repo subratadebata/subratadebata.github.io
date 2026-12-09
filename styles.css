@@ -878,9 +878,7 @@ h3 {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin: 50px 0 14px;
-  padding-top: 18px;
-  border-top: 1px solid #edf0ec;
+  margin: 0 0 14px;
   scroll-margin-top: 100px;
 }
 
@@ -894,6 +892,10 @@ h3 {
 .private-project-grid {
   margin-top: 0;
   grid-template-columns: repeat(2, 1fr);
+}
+
+.more-work-heading {
+  margin-top: 64px;
 }
 
 .private-project-card {
@@ -1616,7 +1618,10 @@ h3 {
     align-items: flex-start;
     flex-direction: column;
     gap: 5px;
-    margin-top: 38px;
+  }
+
+  .more-work-heading {
+    margin-top: 45px;
   }
 
   .private-project-grid {
