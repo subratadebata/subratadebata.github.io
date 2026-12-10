@@ -14,15 +14,24 @@
       property="og:description"
       content="A little about my work, the things I build, and the tools I use."
     />
+    <meta property="og:image" content="./subrata-kumar-debata.jpg" />
+    <meta name="twitter:card" content="summary" />
     <title>Subrata Kumar Debata — Staff Software Engineer</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
+    <script>
+      (() => {
+        const savedTheme = localStorage.getItem("theme");
+        const systemTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = savedTheme || systemTheme;
+      })();
+    </script>
     <script src="./script.js" defer></script>
   </head>
   <body>
@@ -34,6 +43,21 @@
           <span class="wordmark-mark">sd<span>.</span></span>
           <span class="wordmark-name">Subrata Debata</span>
         </a>
+        <button
+          class="theme-toggle"
+          type="button"
+          aria-label="Switch to dark theme"
+          title="Switch theme"
+          onclick="const nextTheme=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=nextTheme;localStorage.setItem('theme',nextTheme);this.setAttribute('aria-label',nextTheme==='dark'?'Switch to light theme':'Switch to dark theme');this.setAttribute('aria-pressed',String(nextTheme==='dark'));this.title=nextTheme==='dark'?'Switch to light theme':'Switch to dark theme';document.querySelector('meta[name=theme-color]')?.setAttribute('content',nextTheme==='dark'?'#101713':'#f6f7f4')"
+        >
+          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="3.5"></circle>
+            <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"></path>
+          </svg>
+          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 15.2A8.5 8.5 0 0 1 8.8 4 8.5 8.5 0 1 0 20 15.2Z"></path>
+          </svg>
+        </button>
         <button
           class="menu-toggle"
           type="button"
@@ -87,6 +111,20 @@
             </figcaption>
           </figure>
         </div>
+        <div class="container career-metrics" aria-label="Career highlights">
+          <div class="career-metric">
+            <strong>11+</strong>
+            <span>Years of engineering experience</span>
+          </div>
+          <div class="career-metric">
+            <strong>Full-stack</strong>
+            <span>Backend, cloud &amp; frontend systems</span>
+          </div>
+          <div class="career-metric">
+            <strong>Enterprise</strong>
+            <span>Connected, reliable software delivery</span>
+          </div>
+        </div>
         <div class="container hero-bottom">
           <span>SCROLL TO EXPLORE</span>
           <span class="scroll-line"></span>
@@ -121,6 +159,9 @@
                 A multi-tenant healthcare operations platform covering outpatient and inpatient
                 workflows, appointments, billing, pharmacy, laboratory, inventory, and role-based access.
               </p>
+              <p class="project-outcome">
+                Outcome: one connected system for clinical operations and administrative workflows.
+              </p>
               <div class="tag-list">
                 <span>React</span><span>TypeScript</span><span>Node.js</span><span>PostgreSQL</span>
               </div>
@@ -137,6 +178,9 @@
               <p>
                 A market dashboard for Indian and global stocks, with live index snapshots,
                 watchlists, price alerts, corporate-event coverage, market news, and analysis notes.
+              </p>
+              <p class="project-outcome">
+                Outcome: a focused view of market signals, alerts, and research in one workspace.
               </p>
               <div class="tag-list">
                 <span>React</span><span>TypeScript</span><span>Market data</span><span>Watchlists</span>
@@ -266,9 +310,9 @@
               <div class="experience-detail">
                 <h3>Renesas Electronics</h3>
                 <p>Staff Software Engineer</p>
-                <span>Building technology for a smarter, connected world.</span>
+                <span>Built and evolved software for connected, performance-sensitive technology products.</span>
               </div>
-              <span class="experience-arrow" aria-hidden="true">↗</span>
+              <span class="experience-arrow" aria-hidden="true"></span>
             </article>
             <article class="experience-item">
               <span class="experience-marker"></span>
@@ -276,9 +320,9 @@
               <div class="experience-detail">
                 <h3>Philips</h3>
                 <p>Software Engineering</p>
-                <span>Experience across products and technology.</span>
+                <span>Contributed to reliable, user-focused technology across complex product environments.</span>
               </div>
-              <span class="experience-arrow" aria-hidden="true">↗</span>
+              <span class="experience-arrow" aria-hidden="true"></span>
             </article>
             <article class="experience-item">
               <span class="experience-marker"></span>
@@ -286,9 +330,9 @@
               <div class="experience-detail">
                 <h3>Bank of America</h3>
                 <p>Software Engineering</p>
-                <span>Experience across products and technology.</span>
+                <span>Delivered dependable enterprise software across systems with demanding quality and scale requirements.</span>
               </div>
-              <span class="experience-arrow" aria-hidden="true">↗</span>
+              <span class="experience-arrow" aria-hidden="true"></span>
             </article>
           </div>
         </div>
@@ -330,10 +374,14 @@
           <div class="contact-orb contact-orb-two"></div>
           <div class="contact-content">
             <p class="eyebrow">05 / YOUR TURN</p>
-            <h2>Have something<br />good in mind?</h2>
-            <p>I’m always glad to connect with thoughtful people and interesting ideas.</p>
-            <a class="button button-light" href="mailto:debata.subrata@gmail.com">
-              Say hello <span aria-hidden="true">↗</span>
+            <h2>Let’s find a time<br />to talk.</h2>
+            <p>Request a meeting by email and include a time that works for you.</p>
+            <a
+              class="button button-light"
+              href="mailto:debata.subrata@gmail.com?subject=Meeting%20request&amp;body=Hi%20Subrata%2C%0A%0AI%27d%20like%20to%20schedule%20a%20meeting.%0A%0APurpose%3A%20%0APreferred%20date%20and%20time%20(with%20time%20zone)%3A%20%0ADuration%3A%20%0A%0AThanks!"
+              aria-label="Request a meeting with Subrata by email"
+            >
+              Request a meeting <span aria-hidden="true">↗</span>
             </a>
           </div>
           <div class="contact-details">
