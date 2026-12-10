@@ -1,0 +1,41 @@
+---
+layout: default
+title: Blog
+description: Notes on software engineering, building reliable systems, and lessons from the work.
+permalink: /blog/
+---
+<section class="blog-section">
+  <div class="container blog-container">
+    <header class="blog-heading">
+      <p class="eyebrow">WRITING / IDEAS / PRACTICE</p>
+      <h1>Notes from the work.</h1>
+      <p>Thoughts on software engineering, building reliable systems, and lessons learned along the way.</p>
+    </header>
+
+    {% if site.posts.size > 0 %}
+      <div class="blog-list" aria-label="Articles">
+        {% for post in site.posts %}
+          <article class="blog-card">
+            <p class="blog-post-meta">
+              <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+              {% if post.categories.size > 0 %}<span aria-hidden="true">·</span><span>{{ post.categories | join: ", " | escape }}</span>{% endif %}
+            </p>
+            <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+            {% if post.description %}
+              <p class="blog-card-description">{{ post.description | escape }}</p>
+            {% else %}
+              <p class="blog-card-description">{{ post.excerpt | strip_html | normalize_whitespace | truncate: 180 }}</p>
+            {% endif %}
+            <a class="text-link" href="{{ post.url | relative_url }}">Read article <span aria-hidden="true">↗</span></a>
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <div class="blog-empty">
+        <p class="eyebrow">FIRST NOTES, SOON</p>
+        <h2>Good ideas are worth writing down.</h2>
+        <p>New articles will appear here. In the meantime, <a href="{{ '/#contact' | relative_url }}">get in touch</a>.</p>
+      </div>
+    {% endif %}
+  </div>
+</section>

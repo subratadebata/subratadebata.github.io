@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<article class="blog-section">
+  <div class="container blog-container">
+    <header class="blog-post-header">
+      <p class="eyebrow">NOTES ON SOFTWARE &amp; ENGINEERING</p>
+      <h1>{{ page.title | escape }}</h1>
+      <p class="blog-post-meta">
+        <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+        {% if page.author %}<span aria-hidden="true">·</span><span>{{ page.author | escape }}</span>{% endif %}
+      </p>
+      {% if page.description %}<p class="blog-post-description">{{ page.description | escape }}</p>{% endif %}
+    </header>
+    <div class="blog-content">
+      {{ content }}
+    </div>
+    <footer class="blog-post-footer">
+      <a class="text-link" href="{{ '/blog/' | relative_url }}">← All articles</a>
+    </footer>
+  </div>
+</article>

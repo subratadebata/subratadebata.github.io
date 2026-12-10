@@ -1,21 +1,48 @@
-# Subrata Debata — Portfolio
+# Subrata Debata — Portfolio and Blog
 
-A responsive, static portfolio for Subrata Kumar Debata.
+A responsive portfolio and Markdown-powered blog for Subrata Kumar Debata. GitHub Pages builds the blog with Jekyll.
 
-## Run locally
+## Write a blog post
 
-Open `index.html` in a browser, or start a local static server from this folder:
+Create a Markdown file in `_posts/` named with its publish date and URL slug:
+
+```text
+_posts/YYYY-MM-DD-your-post-title.md
+```
+
+Start the file with front matter:
+
+```yaml
+---
+layout: post
+title: "Your post title"
+date: 2026-12-10 09:00:00 +0530
+description: "A short summary for the blog index and search results."
+---
+```
+
+Use the real publication date in the `date` field. Write the article below the closing `---` using Markdown. Commit and push the post to `main`; GitHub Pages will build and publish it under `/blog/your-post-title/`. Posts appear automatically on `/blog/` and in `/feed.xml`.
+
+## Local preview
+
+The portfolio can still be previewed as static files with:
 
 ```powershell
 python -m http.server 4173
 ```
 
-Then visit `http://localhost:4173`.
+For a rendered Jekyll preview, install Ruby and Bundler, then run:
+
+```powershell
+bundle install
+bundle exec jekyll serve
+```
+
+Visit `http://localhost:4000`.
 
 ## Deploy
 
-The site has no build step or runtime dependencies. Import this folder into Vercel, or run
-`vercel --prod` from the project directory.
+GitHub Pages builds and deploys the site from the repository's `main` branch.
 
 After deployment, add the live URL to the Portfolio section in the
 [GitHub profile README](https://github.com/subratadebata/subratadebata).

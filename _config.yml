@@ -1,0 +1,21 @@
+title: Subrata Kumar Debata
+description: Notes on software engineering, building reliable systems, and lessons from the work.
+url: https://subratadebata.github.io
+baseurl: ""
+permalink: /blog/:title/
+markdown: kramdown
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - .github
