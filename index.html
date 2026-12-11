@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!doctype html>
 <html lang="en">
   <head>
@@ -265,6 +268,32 @@
 
         </div>
       </section>
+
+      {% assign latest_post = site.posts.first %}
+      {% if latest_post %}
+      <section class="latest-writing-section section-shell" aria-labelledby="latest-writing-title">
+        <div class="container latest-writing-grid">
+          <div class="latest-writing-intro">
+            <p class="eyebrow">WRITING / LATEST</p>
+            <h2 id="latest-writing-title">Notes from the <span>work.</span></h2>
+            <p>Ideas and lessons from building software, systems, and products.</p>
+            <a class="text-link" href="{{ '/blog/' | relative_url }}">All articles <span aria-hidden="true">↗</span></a>
+          </div>
+          <article class="latest-post-card">
+            <p class="blog-post-meta">
+              <time datetime="{{ latest_post.date | date_to_xmlschema }}">{{ latest_post.date | date: "%B %-d, %Y" }}</time>
+            </p>
+            <h3><a href="{{ latest_post.url | relative_url }}">{{ latest_post.title | escape }}</a></h3>
+            {% if latest_post.description %}
+              <p>{{ latest_post.description | escape }}</p>
+            {% else %}
+              <p>{{ latest_post.excerpt | strip_html | normalize_whitespace | truncate: 190 }}</p>
+            {% endif %}
+            <a class="text-link" href="{{ latest_post.url | relative_url }}">Read the latest post <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </section>
+      {% endif %}
 
       <section class="about-section section-shell" id="about">
         <div class="container about-grid">
