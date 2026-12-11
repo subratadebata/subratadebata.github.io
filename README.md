@@ -1,4 +1,4 @@
-# Subrata Debata — Portfolio and Blog
+# Subrata Kumar Debata — Portfolio and Blog
 
 A responsive portfolio and Markdown-powered blog for Subrata Kumar Debata. GitHub Pages builds the blog with Jekyll.
 
