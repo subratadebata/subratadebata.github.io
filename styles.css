@@ -1392,11 +1392,6 @@ h3 {
 }
 
 .blog-post-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 16px;
   margin-top: 44px;
   padding-top: 20px;
   border-top: 1px solid var(--line);
@@ -1407,6 +1402,7 @@ h3 {
   align-items: center;
   flex-wrap: wrap;
   gap: 12px;
+  margin-top: 16px;
 }
 
 .share-button {
