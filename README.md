@@ -52,3 +52,9 @@ builds the site with Jekyll, and publishes the generated `_site` directory.
 
 After deployment, add the live URL to the Portfolio section in the
 [GitHub profile README](https://github.com/subratadebata/subratadebata).
+
+## Likes and comments
+
+Blog posts use Giscus, backed by the repository's GitHub Discussions. Readers
+sign in with GitHub to react or comment; discussions are public. The same post
+path shares one discussion on GitHub Pages and Vercel.

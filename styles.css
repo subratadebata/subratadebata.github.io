@@ -1370,6 +1370,27 @@ h3 {
   text-align: left;
 }
 
+.discussion-section {
+  margin-top: 44px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.discussion-section h2 {
+  margin: 0 0 8px;
+  font-size: 24px;
+  letter-spacing: -0.6px;
+}
+
+.discussion-section > p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.discussion-section .giscus {
+  margin-top: 24px;
+}
+
 .blog-post-footer {
   margin-top: 44px;
   padding-top: 20px;
