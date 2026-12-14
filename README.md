@@ -44,5 +44,10 @@ Visit `http://localhost:4000`.
 
 GitHub Pages builds and deploys the site from the repository's `main` branch.
 
+For automatic Vercel deployments, connect this GitHub repository in the Vercel
+project's **Settings → Git** page. The build settings are defined in
+[`vercel.json`](./vercel.json); pushes to `main` deploy to production, and other
+branches receive preview deployments.
+
 After deployment, add the live URL to the Portfolio section in the
 [GitHub profile README](https://github.com/subratadebata/subratadebata).

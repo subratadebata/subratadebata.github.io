@@ -1,0 +1,5 @@
+{
+  "installCommand": "bundle install",
+  "buildCommand": "RUBYOPT=-EUTF-8:UTF-8 bundle exec jekyll build",
+  "outputDirectory": "_site"
+}
