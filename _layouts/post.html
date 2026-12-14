@@ -38,6 +38,15 @@ layout: default
     </section>
     <footer class="blog-post-footer">
       <a class="text-link" href="{{ '/blog/' | relative_url }}">← All articles</a>
+      <div class="blog-post-share">
+        <button
+          class="share-button"
+          type="button"
+          data-share-post
+          data-share-title="{{ page.title | escape }}"
+        >Share post <span aria-hidden="true">↗</span></button>
+        <span class="share-status" data-share-status aria-live="polite"></span>
+      </div>
     </footer>
   </div>
 </article>

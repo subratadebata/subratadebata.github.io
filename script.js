@@ -3,6 +3,8 @@ const primaryNavigation = document.querySelector("#primary-navigation");
 const currentYear = document.querySelector("#current-year");
 const localTime = document.querySelector("#local-time");
 const themeToggle = document.querySelector(".theme-toggle");
+const shareButton = document.querySelector("[data-share-post]");
+const shareStatus = document.querySelector("[data-share-status]");
 
 if (currentYear) {
   currentYear.textContent = String(new Date().getFullYear());
@@ -41,6 +43,36 @@ function updateThemeControl() {
 }
 
 updateThemeControl();
+
+if (shareButton && shareStatus) {
+  shareButton.addEventListener("click", async () => {
+    const shareData = {
+      title: shareButton.dataset.shareTitle || document.title,
+      url: window.location.href,
+    };
+
+    if (navigator.share) {
+      try {
+        await navigator.share(shareData);
+        shareStatus.textContent = "Thanks for sharing.";
+        return;
+      } catch (error) {
+        if (error instanceof DOMException && error.name === "AbortError") {
+          shareStatus.textContent = "Sharing cancelled.";
+          return;
+        }
+      }
+    }
+
+    try {
+      await navigator.clipboard.writeText(shareData.url);
+      shareStatus.textContent = "Link copied to clipboard.";
+    } catch (error) {
+      console.error("Unable to copy the article link.", error);
+      shareStatus.textContent = `Copy this link: ${shareData.url}`;
+    }
+  });
+}
 
 if (menuToggle && primaryNavigation) {
   const closeMenu = () => {

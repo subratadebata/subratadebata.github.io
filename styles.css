@@ -1392,9 +1392,49 @@ h3 {
 }
 
 .blog-post-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
   margin-top: 44px;
   padding-top: 20px;
   border-top: 1px solid var(--line);
+}
+
+.blog-post-share {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.share-button {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 160ms ease, color 160ms ease;
+}
+
+.share-button:hover,
+.share-button:focus-visible {
+  border-color: var(--green);
+  color: var(--green);
+}
+
+.share-status {
+  color: var(--muted);
+  font-size: 13px;
 }
 
 :root[data-theme="dark"] .blog-heading > p:last-child,

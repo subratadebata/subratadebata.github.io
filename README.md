@@ -58,3 +58,6 @@ After deployment, add the live URL to the Portfolio section in the
 Blog posts use Giscus, backed by the repository's GitHub Discussions. Readers
 sign in with GitHub to react or comment; discussions are public. The same post
 path shares one discussion on GitHub Pages and Vercel.
+
+Each post also has a share button. It opens the device's share options when
+available, or copies the article link to the clipboard.
