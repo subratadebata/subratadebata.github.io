@@ -11,11 +11,14 @@
     "score": 5.36,
     "article_id": "d02c76042aeec2e7",
     "content": "11 Engineering Milestones to Expect in 2027\n\nSunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Sciences expects to go one step further and record the first self-sustaining ignition of its Experimental Advanced Superconducting Tokamak (EAST).\n\nWhy it matters for technology leaders:\nThe broader significance will become clearer as the technology moves from promising demonstrations toward dependable, practical deployment.\n\nWhat real-world milestone would show that this technology is ready to scale?\n\nRead more: https://spectrum.ieee.org/engineering-milestones-in-2027\n\n#EmergingTech #Innovation #TechBrief",
-    "status": "issue_creating",
+    "status": "issue_created",
     "created_at": "2027-01-01T09:04:30.655535+00:00",
     "linkedin_post_id": null,
     "execution_timestamp": "2027-01-01T18:16:02.614549+00:00",
-    "status_before_issue": "review_pending"
+    "github_issue_status": "created",
+    "github_issue_number": 1,
+    "github_issue_url": "https://github.com/subratadebata/subratadebata.github.io/issues/1",
+    "issue_created_at": "2027-01-01T18:16:05.083016+00:00"
   },
   {
     "title": "The latest AI news we announced in December 2026",
