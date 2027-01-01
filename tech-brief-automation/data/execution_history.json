@@ -1737,5 +1737,11 @@
       }
     ],
     "timestamp": "2027-01-01T18:54:23.179572+00:00"
+  },
+  {
+    "status": "issue_created",
+    "article_id": "cfa353ab78cfbcc4",
+    "issue_url": "https://github.com/subratadebata/subratadebata.github.io/issues/2",
+    "timestamp": "2027-01-01T18:54:25.837136+00:00"
   }
 ]
