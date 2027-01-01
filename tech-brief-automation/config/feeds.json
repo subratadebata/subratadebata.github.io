@@ -1,0 +1,72 @@
+[
+  {
+    "name": "OpenAI News",
+    "url": "https://openai.com/news/rss.xml",
+    "credibility": 5,
+    "categories": ["artificial_intelligence"],
+    "primary": true
+  },
+  {
+    "name": "Google AI Blog",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+    "credibility": 5,
+    "categories": ["artificial_intelligence"],
+    "primary": true
+  },
+  {
+    "name": "Google Research",
+    "url": "https://blog.research.google/feeds/posts/default?alt=rss",
+    "credibility": 5,
+    "categories": ["artificial_intelligence", "emerging_technology"],
+    "primary": true
+  },
+  {
+    "name": "Microsoft Official Blog",
+    "url": "https://blogs.microsoft.com/feed/",
+    "credibility": 5,
+    "categories": ["artificial_intelligence", "information_technology"],
+    "primary": true
+  },
+  {
+    "name": "NVIDIA Blog",
+    "url": "https://blogs.nvidia.com/feed/",
+    "credibility": 5,
+    "categories": ["artificial_intelligence", "semiconductors", "automotive_technology"],
+    "primary": true
+  },
+  {
+    "name": "arXiv Artificial Intelligence",
+    "url": "https://export.arxiv.org/rss/cs.AI",
+    "credibility": 4,
+    "categories": ["artificial_intelligence", "emerging_technology"],
+    "primary": true
+  },
+  {
+    "name": "arXiv Computer Vision",
+    "url": "https://export.arxiv.org/rss/cs.CV",
+    "credibility": 4,
+    "categories": ["artificial_intelligence", "healthcare_technology"],
+    "primary": true
+  },
+  {
+    "name": "Google Technology Blog",
+    "url": "https://blog.google/innovation-and-ai/technology/rss/",
+    "credibility": 5,
+    "categories": ["artificial_intelligence", "semiconductors", "healthcare_technology", "automotive_technology", "information_technology", "emerging_technology"],
+    "primary": true
+  },
+  {
+    "name": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/feed/",
+    "credibility": 4,
+    "categories": ["artificial_intelligence", "semiconductors", "healthcare_technology", "automotive_technology", "information_technology", "emerging_technology"],
+    "primary": false
+  },
+  {
+    "name": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/feeds/feed.rss",
+    "credibility": 4,
+    "categories": ["semiconductors", "healthcare_technology", "automotive_technology", "emerging_technology"],
+    "primary": false
+  }
+]

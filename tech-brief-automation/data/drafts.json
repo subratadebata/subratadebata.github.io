@@ -1,0 +1,47 @@
+{
+  "d02c76042aeec2e7": {
+    "title": "11 Engineering Milestones to Expect in 2027",
+    "description": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Sciences expects to go one step further and record the first self-sustaining ignition of its Experimental Advanced Superconducting Tokamak (EAST). Both Sparc and EAST are examples of tokamaks, a class of doughnut-shaped reactors that confine plasma with powerful magnets to mimic the nuclear-fusion reactions within the sun. The Leap-Second Era Ends In 1972, the leap second was introduced to contend with the subtle difference between timekeeping based on Earth’s rotation and that based on atomic clocks. Extra seconds have been added to our clocks on an ad hoc basis; however, each addition risks crashing electronic systems. Software has been ( mostly ) able to manage the 27 leap seconds so far. But since around 2020, Earth’s rotation has been speeding up, introducing the possibility of a negative leap second. Now the International Bureau of Weights and Measures has voted to let the seconds add up to a full leap hour before making an adjustment, which likely won’t happen for hundreds of years. The change will officially take effect in May 2027. Saudi Arabia’s Homegrown EV Hits the Road Ceer Motors , an EV startup in Saudi Arabia, plans to deliver its first vehicles in early 2027. Developed as a joint venture between the Saudis’ Public Investment Fund (PIF) and the electronics contract manufacturer Foxconn, Ceer is launching two models of its Exobot (a sedan and an SUV), both designed to withstand the Middle East’s extreme heat. The high-power luxury vehicles contain three electric motors and will be built in King Abdullah Economic City. Both Exobot models are priced at 399,000 Saudi riyal (about US $106,000), comparable to EVs from California-based Lucid Motors —a not-yet-profitable company of which the PIF holds a majority stake . A Fourth Advanced Chipmaker Emerges For nearly all of the last decade, only three chip manufacturers—Intel, Samsung, and Taiwan Semiconductor Manufacturing Corp.—have continued to push ahead on Moore’s Law and pursue cutting-edge process nodes. In 2027, a fourth will join them. Rapidus , a consortium of companies backed by the Japanese government, is set to begin full-scale manufacturing of processors at the 2-nanometer node , the most advanced process technology now in commercial production. Though much smaller than the top three companies, Rapidus plans to become profitable using a more artisanal “single-wafer” process , in which each wafer is handled individually. This allows for more precise control and flexibility than the typical batch processing, which makes it especially useful for advanced chips with fine details, such as high-resolution CMOS image sensors. Fan-on-a-Chip Cools Smartphones and Data Centers AI applications generate a lot of heat. Whether it’s data centers running large models or the consumer devices that access those models, the thermally demanding systems need a way to keep chips cool. In 2027, some systems will be cooled by solid-state tech developed by xMEMS Labs , based in Santa Clara, Calif. Its “fan-on-a-chip” technology relies on piezoelectric materials, which xMEMS already uses in its all-silicon microspeakers. When an electrical charge is applied to the material, it changes shape, opening and closing tiny vents to move hot air. The chip is just 1.13 millimeters thick, so it’s ideal for devices like AI glasses and smartphones that require compact cooling. The first commercial products with the chip are expected to reach the market in early 2027. India’s First Crewed Mission to Orbit Only three nations have independently launched crewed missions into space: the Soviet Union, the United ",
+    "source": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+    "published_at": "2026-12-30T15:00:03+00:00",
+    "category": "emerging_technology",
+    "credibility": 4,
+    "primary": false,
+    "score": 5.65,
+    "article_id": "d02c76042aeec2e7",
+    "content": "11 Engineering Milestones to Expect in 2027\n\nSunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Sciences expects to go one step further and record the first self-sustaining ignition of its Experimental Advanced Superconducting Tokamak (EAST).\n\nWhy it matters for technology leaders:\nThe broader significance will become clearer as the technology moves from promising demonstrations toward dependable, practical deployment.\n\nWhat real-world milestone would show that this technology is ready to scale?\n\nRead more: https://spectrum.ieee.org/engineering-milestones-in-2027\n\n#EmergingTech #Innovation #TechBrief",
+    "status": "review_pending",
+    "created_at": "2027-01-01T09:04:30.655535+00:00"
+  },
+  "e69ef195ac7c9208": {
+    "title": "The latest AI news we announced in December 2026",
+    "description": "Here are Google’s latest AI updates from December 2026",
+    "source": "Google AI Blog",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "published_at": "2026-12-29T15:00:00+00:00",
+    "category": "artificial_intelligence",
+    "credibility": 5,
+    "primary": true,
+    "score": 4.15,
+    "article_id": "e69ef195ac7c9208",
+    "content": "The latest AI news we announced in December 2026\n\nHere are Google’s latest AI updates from December 2026\n\nWhy it matters for AI teams and technology leaders:\nThe key question is how this capability performs in real workflows: reliability, governance and measurable usefulness will determine its lasting value.\n\nWhat will matter most for adoption: reliability, governance or measurable value?\n\nRead more: https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/\n\n#ArtificialIntelligence #AI #TechBrief",
+    "status": "review_pending",
+    "created_at": "2027-01-01T09:14:57.300541+00:00"
+  },
+  "cfa353ab78cfbcc4": {
+    "title": "60 of our biggest announcements in 2026",
+    "description": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+    "source": "Google AI Blog",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "published_at": "2026-12-29T15:00:00+00:00",
+    "category": "artificial_intelligence",
+    "credibility": 5,
+    "primary": true,
+    "score": 4.65,
+    "article_id": "cfa353ab78cfbcc4",
+    "content": "60 of our biggest announcements in 2026\n\nA month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.\n\nWhy it matters for AI teams and technology leaders:\nThe key question is how this capability performs in real workflows: reliability, governance and measurable usefulness will determine its lasting value.\n\nWhat will matter most for adoption: reliability, governance or measurable value?\n\nRead more: https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/\n\n#ArtificialIntelligence #AI #TechBrief",
+    "status": "review_pending",
+    "created_at": "2027-01-01T09:16:51.368026+00:00"
+  }
+}

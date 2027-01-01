@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f2ef">
+  <title>Tech Brief | LinkedIn post preview</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #191919;
+      background: #f3f2ef;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 48px 20px;
+    }
+
+    .page {
+      width: min(100%, 680px);
+      margin: 0 auto;
+    }
+
+    .preview-heading {
+      margin: 0 0 18px;
+      color: #536471;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .post {
+      overflow: hidden;
+      border: 1px solid #deddda;
+      border-radius: 10px;
+      background: #fff;
+      box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+    }
+
+    .post-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 18px 20px 12px;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 48px;
+      height: 48px;
+      flex: 0 0 48px;
+      place-items: center;
+      border-radius: 8px;
+      background: #102b43;
+      color: #72dec2;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: -0.05em;
+    }
+
+    .identity {
+      min-width: 0;
+    }
+
+    .identity strong,
+    .identity span {
+      display: block;
+    }
+
+    .identity strong {
+      margin-bottom: 3px;
+      font-size: 14px;
+    }
+
+    .identity span {
+      color: #666;
+      font-size: 12px;
+      line-height: 1.4;
+    }
+
+    .review-badge {
+      margin-left: auto;
+      padding: 6px 9px;
+      border: 1px solid #d6e8df;
+      border-radius: 999px;
+      color: #22664d;
+      background: #f1faf5;
+      font-size: 11px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .post-copy {
+      padding: 4px 20px 18px;
+      font-size: 14px;
+      line-height: 1.55;
+      overflow-wrap: anywhere;
+    }
+
+    .post-copy p {
+      margin: 0 0 13px;
+    }
+
+    .post-copy .headline {
+      margin-bottom: 10px;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .post-copy .why {
+      margin-bottom: 5px;
+      font-weight: 700;
+    }
+
+    .post-copy .hashtags {
+      margin: 0;
+      color: #0a66c2;
+      font-weight: 600;
+    }
+
+    .article-card {
+      display: block;
+      color: inherit;
+      text-decoration: none;
+      border-top: 1px solid #e4e4e4;
+    }
+
+    .article-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1200 / 627;
+      object-fit: cover;
+      background: #102b43;
+    }
+
+    .article-details {
+      padding: 13px 16px 15px;
+      background: #f8f8f7;
+    }
+
+    .article-details .domain {
+      display: block;
+      margin-bottom: 5px;
+      color: #666;
+      font-size: 12px;
+    }
+
+    .article-details strong {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 15px;
+      line-height: 1.35;
+    }
+
+    .article-details .description {
+      display: block;
+      color: #555;
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    .post-actions {
+      display: flex;
+      justify-content: space-around;
+      gap: 8px;
+      padding: 12px 10px;
+      color: #626262;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .post-actions span {
+      padding: 4px 8px;
+    }
+
+    .fine-print {
+      margin: 14px 2px 0;
+      color: #666;
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 520px) {
+      body {
+        padding: 24px 10px;
+      }
+
+      .post-header {
+        padding: 15px 14px 10px;
+      }
+
+      .review-badge {
+        font-size: 10px;
+      }
+
+      .post-copy {
+        padding: 4px 14px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <p class="preview-heading">Tech Brief / LinkedIn post preview</p>
+
+    <article class="post" aria-label="Preview of a Tech Brief LinkedIn post">
+      <header class="post-header">
+        <div class="brand-mark" aria-hidden="true">TB</div>
+        <div class="identity">
+          <strong>Tech Brief</strong>
+          <span>Technology, industry and insight</span>
+          <span>Company Page post preview</span>
+        </div>
+        <span class="review-badge">Review pending</span>
+      </header>
+
+      <section class="post-copy" aria-label="Post text">
+        <p class="headline">11 Engineering Milestones to Expect in 2027</p>
+        <p>Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Sciences expects to go one step further and record the first self-sustaining ignition of its Experimental Advanced Superconducting Tokamak (EAST).</p>
+        <p class="why">Why it matters for technology leaders:</p>
+        <p>The broader significance will become clearer as the technology moves from promising demonstrations toward dependable, practical deployment.</p>
+        <p>What real-world milestone would show that this technology is ready to scale?</p>
+        <p>Read more: <a href="https://spectrum.ieee.org/engineering-milestones-in-2027" target="_blank" rel="noreferrer">spectrum.ieee.org/engineering-milestones-in-2027</a></p>
+        <p class="hashtags">#EmergingTech #Innovation #TechBrief</p>
+      </section>
+
+      <a class="article-card" href="https://spectrum.ieee.org/engineering-milestones-in-2027" target="_blank" rel="noreferrer" aria-label="Open the IEEE Spectrum source article">
+        <img src="linkedin-preview.png" alt="Tech Brief branded Emerging Technology preview graphic">
+        <span class="article-details">
+          <span class="domain">SPECTRUM.IEEE.ORG</span>
+          <strong>11 Engineering Milestones to Expect in 2027</strong>
+          <span class="description">Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation.</span>
+        </span>
+      </a>
+
+      <nav class="post-actions" aria-label="Example LinkedIn actions">
+        <span>Like</span>
+        <span>Comment</span>
+        <span>Repost</span>
+        <span>Send</span>
+      </nav>
+    </article>
+
+    <p class="fine-print">Design mock-up only. This draft has not been published. LinkedIn may render article previews differently across devices and feed surfaces.</p>
+  </main>
+</body>
+</html>

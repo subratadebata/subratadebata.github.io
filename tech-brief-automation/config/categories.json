@@ -1,0 +1,28 @@
+{
+  "artificial_intelligence": [
+    "ai", "artificial intelligence", "generative ai", "large language model", "llm",
+    "ai agent", "machine learning", "deep learning", "openai", "chatgpt",
+    "anthropic", "claude", "gemini", "microsoft ai", "meta ai",
+    "foundation model", "neural network", "inference"
+  ],
+  "semiconductors": [
+    "semiconductor", "chip", "nvidia", "amd", "intel", "tsmc", "qualcomm",
+    "gpu", "processor", "foundry", "chip manufacturing"
+  ],
+  "healthcare_technology": [
+    "healthcare", "medical", "clinical", "diagnostic", "drug discovery",
+    "medical imaging", "biotechnology", "health tech"
+  ],
+  "automotive_technology": [
+    "electric vehicle", "ev ", "autonomous driving", "self-driving",
+    "automotive", "connected vehicle", "mobility", "robotaxi"
+  ],
+  "information_technology": [
+    "cloud computing", "aws", "azure", "cybersecurity", "software engineering",
+    "devops", "enterprise technology", "data center", "information technology"
+  ],
+  "emerging_technology": [
+    "robotics", "quantum computing", "industrial automation",
+    "advanced manufacturing", "future computing", "fusion", "tokamak"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "max_article_age_days": 3,
+  "max_articles_per_run": 20,
+  "minimum_score": 4.5,
+  "request_timeout_seconds": 20,
+  "user_agent": "TechBriefNewsBot/1.0 (+https://github.com/)"
+}
