@@ -49,9 +49,10 @@
     "score": 4.65,
     "article_id": "cfa353ab78cfbcc4",
     "content": "60 of our biggest announcements in 2026\n\nA month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.\n\nWhy it matters for AI teams and technology leaders:\nThe key question is how this capability performs in real workflows: reliability, governance and measurable usefulness will determine its lasting value.\n\nWhat will matter most for adoption: reliability, governance or measurable value?\n\nRead more: https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/\n\n#ArtificialIntelligence #AI #TechBrief",
-    "status": "review_pending",
+    "status": "issue_creating",
     "created_at": "2027-01-01T09:16:51.368026+00:00",
     "linkedin_post_id": null,
-    "execution_timestamp": "2027-01-01T09:16:51.370334+00:00"
+    "execution_timestamp": "2027-01-01T18:54:23.382140+00:00",
+    "status_before_issue": "review_pending"
   }
 ]
