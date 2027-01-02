@@ -3,26 +3,63 @@
     "ai", "artificial intelligence", "generative ai", "large language model", "llm",
     "ai agent", "machine learning", "deep learning", "openai", "chatgpt",
     "anthropic", "claude", "gemini", "microsoft ai", "meta ai",
-    "foundation model", "neural network", "inference"
+    "foundation model", "neural network", "inference", "ai adoption",
+    "ai implementation", "ai deployment", "ai for business", "business ai",
+    "enterprise ai", "small business ai", "ai in banking", "banking ai",
+    "financial services ai", "ai in finance", "ai in healthcare",
+    "healthcare ai", "clinical ai", "ai in retail", "retail ai",
+    "ai in automotive", "automotive ai", "ai in manufacturing",
+    "industrial ai", "ai automation", "ai-powered automation",
+    "ai at scale", "large-scale ai", "small-scale ai", "ai fraud detection",
+    "ai credit scoring", "ai medical diagnosis", "ai diagnostics",
+    "ai retail recommendations"
   ],
   "semiconductors": [
     "semiconductor", "chip", "nvidia", "amd", "intel", "tsmc", "qualcomm",
-    "gpu", "processor", "foundry", "chip manufacturing"
+    "gpu", "processor", "foundry", "chip manufacturing",
+    "semiconductor manufacturing", "semiconductor industry", "chipmaking",
+    "wafer", "wafer fabrication", "chip fabrication", "chip packaging",
+    "advanced packaging", "lithography", "process node", "silicon",
+    "memory chip", "dram", "nand", "high-bandwidth memory", "hbm",
+    "semiconductor supply chain"
   ],
   "healthcare_technology": [
     "healthcare", "medical", "clinical", "diagnostic", "drug discovery",
-    "medical imaging", "biotechnology", "health tech"
+    "medical imaging", "biotechnology", "health tech", "healthcare ai",
+    "medical ai", "ai in healthcare", "ai in medicine", "ai diagnosis",
+    "ai diagnostics", "diagnosis", "clinical decision support", "patient monitoring",
+    "health informatics", "digital health", "healthcare automation",
+    "robotic surgery"
   ],
   "automotive_technology": [
     "electric vehicle", "ev ", "autonomous driving", "self-driving",
-    "automotive", "connected vehicle", "mobility", "robotaxi"
+    "automotive", "connected vehicle", "mobility", "robotaxi",
+    "automobile", "automobile industry", "auto industry", "car industry",
+    "vehicle technology", "autonomous vehicle", "self-driving car",
+    "automotive ai", "ai in automotive", "ai in cars", "driver assistance",
+    "advanced driver assistance", "adas", "automotive manufacturing",
+    "electric car", "smart mobility"
   ],
   "information_technology": [
     "cloud computing", "aws", "azure", "cybersecurity", "software engineering",
-    "devops", "enterprise technology", "data center", "information technology"
+    "devops", "enterprise technology", "data center", "information technology",
+    "technology", "technology news", "tech news", "technology industry",
+    "tech industry", "technology sector", "tech sector", "technology company",
+    "consumer technology", "consumer electronics", "software", "cloud",
+    "digital transformation", "small business technology",
+    "small businesses", "small business", "small and medium-sized business",
+    "small and medium-sized businesses", "smb", "smbs", "sme", "smes",
+    "large enterprise", "large enterprises", "enterprise software",
+    "retail technology", "retail tech", "banking technology",
+    "financial technology", "fintech"
   ],
   "emerging_technology": [
     "robotics", "quantum computing", "industrial automation",
-    "advanced manufacturing", "future computing", "fusion", "tokamak"
+    "advanced manufacturing", "future computing", "fusion", "tokamak",
+    "automation", "factory automation", "process automation",
+    "robotic process automation", "workflow automation",
+    "manufacturing automation", "automated manufacturing",
+    "industrial robotics", "intelligent automation", "small-scale automation",
+    "large-scale automation", "automation at scale"
   ]
 }

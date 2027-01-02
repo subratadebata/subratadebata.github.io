@@ -114,6 +114,33 @@ class PipelineTests(unittest.TestCase):
             "uncategorized",
         )
 
+    def test_expanded_categories_cover_requested_technology_topics(self):
+        categories_path = Path(__file__).resolve().parents[1] / "config" / "categories.json"
+        categories = json.loads(categories_path.read_text(encoding="utf-8"))
+        examples = (
+            (
+                "Technology news for small businesses and large enterprises",
+                "information_technology",
+            ),
+            ("AI in banking: automating fraud detection", "artificial_intelligence"),
+            ("AI supports clinical diagnosis in healthcare", "healthcare_technology"),
+            ("Retailers use AI to improve product recommendations", "artificial_intelligence"),
+            ("Wafer fabrication advances semiconductor packaging", "semiconductors"),
+            ("Robotic process automation scales factory operations", "emerging_technology"),
+            (
+                "Automotive AI for advanced driver assistance",
+                "automotive_technology",
+            ),
+        )
+
+        for title, expected_category in examples:
+            with self.subTest(title=title):
+                article = Article(
+                    title, "", "Source", "https://example.com/story",
+                    "2026-01-01T00:00:00+00:00", "", 4, False,
+                )
+                self.assertEqual(categorize(article, categories), expected_category)
+
     def test_headline_category_takes_precedence_over_secondary_topics(self):
         categories = {
             "artificial_intelligence": ["AI"],

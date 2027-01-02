@@ -15,6 +15,8 @@ choose.
   category relevance, primary-source status, and impact-language signals.
 - Uses article text—not a feed's broad category list—to assign a category;
   stories with no matching category terms are excluded from draft selection.
+- Covers broad technology news and AI applications across banking, healthcare,
+  retail, automotive, semiconductors, business sizes, and industrial automation.
 - Records every fresh article's title, URL, source, category, score, and
   eligibility reason, together with per-feed status, in execution history.
 - Deduplicates canonical article URLs and records article IDs in JSON history.
