@@ -1870,5 +1870,132 @@
       }
     ],
     "timestamp": "2027-01-02T03:58:39.788563+00:00"
+  },
+  {
+    "status": "no_articles",
+    "collected": 5,
+    "scored": 5,
+    "minimum_score": 4.5,
+    "articles": [
+      {
+        "article_id": "d02c76042aeec2e7",
+        "title": "11 Engineering Milestones to Expect in 2027",
+        "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+        "source": "IEEE Spectrum",
+        "published_at": "2026-12-30T15:00:03+00:00",
+        "category": "emerging_technology",
+        "score": 4.96,
+        "eligible": false,
+        "reason": "already_in_history"
+      },
+      {
+        "article_id": "b2042c14f6b7edc0",
+        "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+        "url": "https://spectrum.ieee.org/computer-science-board-game",
+        "source": "IEEE Spectrum",
+        "published_at": "2026-12-31T19:00:02+00:00",
+        "category": "uncategorized",
+        "score": 4.12,
+        "eligible": false,
+        "reason": "no_category_match"
+      },
+      {
+        "article_id": "0abcbc34506f020f",
+        "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+        "url": "https://spectrum.ieee.org/rd-spending",
+        "source": "IEEE Spectrum",
+        "published_at": "2027-01-01T14:00:02+00:00",
+        "category": "uncategorized",
+        "score": 3.92,
+        "eligible": false,
+        "reason": "no_category_match"
+      },
+      {
+        "article_id": "162227bf2553824a",
+        "title": "Here’s to a Year of Innovating Interestingly",
+        "url": "https://spectrum.ieee.org/weird-times-in-tech",
+        "source": "IEEE Spectrum",
+        "published_at": "2026-12-31T14:00:03+00:00",
+        "category": "uncategorized",
+        "score": 2.92,
+        "eligible": false,
+        "reason": "no_category_match"
+      },
+      {
+        "article_id": "2895f0abf92eff17",
+        "title": "Top Tech 2027",
+        "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+        "source": "IEEE Spectrum",
+        "published_at": "2026-12-30T13:51:35+00:00",
+        "category": "artificial_intelligence",
+        "score": 2.41,
+        "eligible": false,
+        "reason": "below_minimum_score"
+      }
+    ],
+    "feeds": [
+      {
+        "name": "OpenAI News",
+        "url": "https://openai.com/news/rss.xml",
+        "status": "ok",
+        "fresh_articles": 0
+      },
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+        "status": "ok",
+        "fresh_articles": 0
+      },
+      {
+        "name": "Google Research",
+        "url": "https://blog.research.google/feeds/posts/default?alt=rss",
+        "status": "ok",
+        "fresh_articles": 0
+      },
+      {
+        "name": "Microsoft Official Blog",
+        "url": "https://blogs.microsoft.com/feed/",
+        "status": "ok",
+        "fresh_articles": 0
+      },
+      {
+        "name": "NVIDIA Blog",
+        "url": "https://blogs.nvidia.com/feed/",
+        "status": "ok",
+        "fresh_articles": 0
+      },
+      {
+        "name": "arXiv Artificial Intelligence",
+        "url": "https://export.arxiv.org/rss/cs.AI",
+        "status": "ok",
+        "fresh_articles": 0
+      },
+      {
+        "name": "arXiv Computer Vision",
+        "url": "https://export.arxiv.org/rss/cs.CV",
+        "status": "ok",
+        "fresh_articles": 0
+      },
+      {
+        "name": "Google Technology Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/rss/",
+        "status": "ok",
+        "fresh_articles": 0
+      },
+      {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/feed/",
+        "status": "error",
+        "error": "not well-formed (invalid token): line 262, column 245",
+        "fresh_articles": 0
+      },
+      {
+        "name": "IEEE Spectrum",
+        "url": "https://spectrum.ieee.org/feeds/feed.rss",
+        "status": "ok",
+        "fresh_articles": 5
+      }
+    ],
+    "timestamp": "2027-01-02T04:02:06.316626+00:00"
   }
 ]
