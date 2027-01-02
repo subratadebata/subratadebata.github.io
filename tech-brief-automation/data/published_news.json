@@ -90,10 +90,12 @@
     "score": 8.25,
     "article_id": "dc6c7af1d21c1313",
     "content": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels\n\narXiv:2612.41831v2 Announce Type: replace Abstract: Vendor kernel libraries for emerging AI accelerators struggle to keep pace with evolving LLM architectures. Across eight open-weight LLMs and VLMs on two Ascend NPU generations, 51% to 61% of device compute time falls outside linear projections and standard attention, led by irregular MoE gathers, batched small-matrix triangular solves, and short causal convolutions.\n\nWhy it matters for AI teams and technology leaders:\nThe key question is how this capability performs in real workflows: reliability, governance and measurable usefulness will determine its lasting value.\n\nWhat will matter most for adoption: reliability, governance or measurable value?\n\nRead more: https://arxiv.org/abs/2612.41831\n\n#ArtificialIntelligence #AI #TechBrief",
-    "status": "issue_creating",
+    "status": "issue_created",
     "created_at": "2027-01-02T10:58:29.021421+00:00",
-    "github_issue_status": "pending",
+    "github_issue_status": "created",
     "execution_timestamp": "2027-01-02T10:58:29.309295+00:00",
-    "status_before_issue": "review_pending"
+    "github_issue_number": 4,
+    "github_issue_url": "https://github.com/subratadebata/subratadebata.github.io/issues/4",
+    "issue_created_at": "2027-01-02T10:58:32.090348+00:00"
   }
 ]
