@@ -64,8 +64,11 @@
     "score": 4.6,
     "article_id": "b2042c14f6b7edc0",
     "content": "Engineer Turns Basic Computer Science Into a Family Board Game\n\nAround 2002, Allan Pincus wanted to play a computer game with his young son, Jared . The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS EMPLOYER: Bank of America in Hopewell, N.J. JOB TITLE: Vice president of global technology MEMBER GRADE: Member ALMA MATERS: Drexel University, Philadelphia National Technological University, Fort Collins, Colo. “I wish there were a computer-type game that wasn’t on the computer that we could all play around the table,” he recalls saying.\n\nWhy it matters for IT leaders:\nFor organizations, the impact will depend on security, interoperability, operating cost and how well the technology fits existing systems.\n\nWhat should teams evaluate first: security, integration, reliability or cost?\n\nRead more: https://spectrum.ieee.org/computer-science-board-game\n\n#Technology #IT #TechBrief",
-    "status": "issue_creating",
+    "status": "issue_created",
     "created_at": "2027-01-02T04:43:12.498875+00:00",
-    "status_before_issue": "review_pending"
+    "github_issue_status": "created",
+    "github_issue_number": 3,
+    "github_issue_url": "https://github.com/subratadebata/subratadebata.github.io/issues/3",
+    "issue_created_at": "2027-01-02T04:43:15.017961+00:00"
   }
 }
